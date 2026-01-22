@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Spin Wheel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Spin the Wheel</h1>
+        <!-- Result Display -->
+        <div id="result" class="result hidden">
+            <h2>You Win:</h2>
+            <p id="resultText"></p>
+            <button id="remove-winner-btn" class="hidden">Remove</button>
+        </div>
+        <!-- Wheel Container -->
+        <div class="wheel-container">
+            <svg class="arrow" id="arrow" viewbox="8 10 24 25">
+                 <polygon points="20,35 10,10 20,15 30,10" fill="red" />
+            </svg>
+            <canvas id="wheelCanvas" width="500" height="500"></canvas>
+            <button id="spinBtn" class="spin-button">SPIN</button>
+        </div>
+     </div>
+
+    <!-- Controls -->
+        <div class="controls">
+            <h3>Manage Items</h3>
+            <div class="input-group">
+                <input type="text" id="itemInput" placeholder="Tambahkan Nama" />
+                <button id="addBtn" class="btn btn-add">Add Item</button>
+            </div>
+            
+            <button id = "clrBtn" class="clr btn-clr">Remove All Names</button>
+            
+            <div class="items-list">
+                <h4>Current Items:</h4>
+                <ul id="itemsList"></ul>
+            </div>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
